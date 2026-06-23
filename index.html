@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Super Cute Portfolio ✨</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Mitr & Itim) เพิ่มความน่ารัก -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Itim&family=Mitr:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Mitr', sans-serif; }
+        h1, h2, h3, .nav-logo { font-family: 'Itim', cursive; }
+        
+        /* ตั้งค่าระยะเยื้องเวลาคลิกเมนูแล้วเลื่อนลงมา หัวข้อจะได้ไม่โดนแถบเมนูบัง */
+        section { scroll-margin-top: 5rem; }
+        
+        /* ลูกเล่นพื้นหลังขยับได้ (Holographic Gradient Animation) */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .animate-holo {
+            background: linear-gradient(-45deg, #ff9a9e, #fecfef, #a1c4fd, #c2e9fb);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+        }
+    </style>
+</head>
+<body class="bg-[#fff5f7] text-slate-700 antialiased overflow-x-hidden">
+
+    <!-- 1. แถบเมนูนำทาง (Cute Navbar) -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/70 backdrop-blur-lg z-50 border-b border-pink-100 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#home" class="nav-logo text-2xl font-bold bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-500 bg-clip-text text-transparent hover:scale-110 transition-transform">🌸 CUTE.PORT 🌸</a>
+            
+            <!-- เมนูคอมพิวเตอร์ -->
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="text-slate-600 hover:text-pink-500 transition-colors">✨ หน้าแรก</a>
+                <a href="#skills" class="text-slate-600 hover:text-purple-500 transition-colors">🧩 ทักษะ</a>
+                <a href="#experience" class="text-slate-600 hover:text-indigo-500 transition-colors">🎒 ประสบการณ์</a>
+                <a href="#portfolio" class="text-slate-600 hover:text-cyan-500 transition-colors">🎀 ผลงาน</a>
+                <a href="#contact" class="text-slate-600 hover:text-rose-500 transition-colors">💌 ติดต่อฉัน</a>
+            </div>
+
+            <!-- ปุ่มเปิดเมนูมือถือ (ปุ่มหัวใจดุ๊กดิ๊ก) -->
+            <button id="menu-btn" class="block md:hidden text-pink-500 hover:text-purple-600 focus:outline-none">
+                <i class="fa-solid fa-heart text-2xl animate-pulse"></i>
+            </button>
+        </div>
+
+        <!-- เมนูมือถือ -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/90 backdrop-blur-md border-b border-pink-100 px-6 py-4 space-y-3 shadow-md">
+            <a href="#home" class="block font-medium text-slate-600 hover:text-pink-500 py-1">✨ หน้าแรก</a>
+            <a href="#skills" class="block font-medium text-slate-600 hover:text-purple-500 py-1">🧩 ทักษะ</a>
+            <a href="#experience" class="block font-medium text-slate-600 hover:text-indigo-500 py-1">🎒 ประสบการณ์</a>
+            <a href="#portfolio" class="block font-medium text-slate-600 hover:text-cyan-500 py-1">🎀 ผลงาน</a>
+            <a href="#contact" class="block font-medium text-slate-600 hover:text-rose-500 py-1">💌 ติดต่อฉัน</a>
+        </div>
+    </nav>
+
+    <!-- ส่วนหัว (Super Cute Hero Section) -->
+    <header id="home" class="pt-32 pb-20 md:py-40 min-h-screen flex items-center animate-holo relative overflow-hidden">
+        <!-- ฟองสบู่ลอยๆ ตกแต่งหน้าเว็บ -->
+        <div class="absolute w-72 h-72 bg-white/30 rounded-full -top-20 -left-20 blur-2xl"></div>
+        <div class="absolute w-96 h-96 bg-pink-200/40 rounded-full -bottom-20 -right-20 blur-3xl"></div>
+
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center w-full relative z-10">
+            <!-- ข้อความต้อนรับ -->
+            <div class="space-y-6 order-2 md:order-1 text-center md:text-left">
+                <span class="bg-white/80 text-pink-600 px-5 py-2 rounded-full text-sm font-bold tracking-wide shadow-sm border border-pink-100 inline-block">💖 Welcome to my sweet space!</span>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-slate-800 leading-tight">
+                    ฮัลโหล! ฉันชื่อ <br><span class="bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-600 bg-clip-text text-transparent">อภิชญา โพธิ์ศิริ</span>
+                </h1>
+                <p class="text-lg text-slate-600 max-w-md mx-auto md:mx-0">
+                    นักศึกษาแผนกวิชาเทคโนโลยีคอมพิวเตอร์ สาขาเทคโนโลยีคอมพิวเตอร์ ปวส.1/2 ยินดีที่ได้รู้จักทุกคนน้าาา~ 💘
+                </p>
+                <div class="pt-4 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                    <a href="#portfolio" class="bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-bold px-8 py-3.5 rounded-full shadow-lg shadow-pink-200 transition-all transform hover:-translate-y-1 hover:scale-105 text-center">
+                        🍒 ไปดูผลงานเลยย
+                    </a>
+                    <a href="#contact" class="bg-white/90 hover:bg-white text-slate-700 border border-pink-200 font-bold px-8 py-3.5 rounded-full shadow-sm transition-all transform hover:-translate-y-1 text-center">
+                        💌 ทักทายกันได้นะ
+                    </a>
+                </div>
+            </div>
+            
+            <!-- รูปภาพตัวเองอลังการ -->
+            <div class="order-1 md:order-2 flex justify-center">
+                <div class="relative w-72 h-72 md:w-96 md:h-96">
+                    <!-- กรอบแบบบิดเบี้ยวสุดเก๋ฟีล Y2K -->
+                    <div class="absolute inset-0 bg-gradient-to-r from-cyan-400 via-pink-400 to-purple-400 rounded-[30%_70%_70%_30%_/_30%_35%_65%_70%] animate-spin duration-10000 opacity-70 blur-sm"></div>
+                    <div class="absolute inset-2 bg-white rounded-[30%_70%_70%_30%_/_30%_35%_65%_70%]"></div>
+                    <!-- รูปภาพหลัก -->
+                    <!-- รูปภาพตัวเองตรงหน้าแรก -->
+<img src="55555.jpg" 
+     alt="รูปถ่ายพอร์ตโฟลิโอ" 
+     class="absolute inset-4 w-[calc(100%-32px)] h-[calc(100%-32px)] object-cover rounded-[30%_70%_70%_30%_/_30%_35%_65%_70%] shadow-2xl border-4 border-pink-100 hover:rotate-3 transition-transform duration-300">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. ทักษะ (Skills Section) -->
+    <section id="skills" class="py-24 bg-white relative">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold text-pink-600 mb-4">⭐ My Super Powers (ทักษะ) ⭐</h2>
+                <p class="text-slate-400">สกิลความสามารถ</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-8 bg-gradient-to-b from-pink-50 to-white rounded-3xl border-2 border-pink-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all">
+                    <div class="w-14 h-14 bg-pink-100 rounded-2xl flex items-center justify-center text-pink-500 text-2xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-pink-600 mb-4">Hard Skills</h3>
+                    <ul class="space-y-2.5 text-slate-600 font-medium">
+                        <li>🔮 HTML / CSS </li>
+                        <li>🦄 JavaScript</li>
+                        <li>🧁 Python / SQL</li>
+                    </ul>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 bg-gradient-to-b from-purple-50 to-white rounded-3xl border-2 border-purple-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all">
+                    <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center text-purple-500 text-2xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-paint-brush"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-purple-600 mb-4">Design & Art</h3>
+                    <ul class="space-y-2.5 text-slate-600 font-medium">
+                        <li>🎨 Figma (UI/UX)</li>
+                        <li>🛍️ Adobe Photoshop</li>
+                        <li>🎀 Canva Design</li>
+                    </ul>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 bg-gradient-to-b from-cyan-50 to-white rounded-3xl border-2 border-cyan-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all">
+                    <div class="w-14 h-14 bg-cyan-100 rounded-2xl flex items-center justify-center text-cyan-500 text-2xl mb-6 shadow-inner">
+                        <i class="fa-solid fa-face-smile-wink"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-cyan-600 mb-4">Soft Skills</h3>
+                    <ul class="space-y-2.5 text-slate-600 font-medium">
+                        <li>🤝 ทำงานเป็นทีมแบบแฮปปี้</li>
+                        <li>🗣️ สื่อสารเก่ง น่ารักเป็นกันเอง</li>
+                        <li>🧠 แก้ไขปัญหาแบบสับแบบปัง</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ประสบการณ์ (Experience Section - แสดงรูปกิจกรรม 6 ภาพจุกๆ) -->
+    <section id="experience" class="py-24 bg-[#fff5f7]">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold text-purple-600 mb-4">🧸 ประสบการณ์สุดคิ้วท์ 🧸</h2>
+                <p class="text-slate-400">ภาพบรรยากาศกิจกรรมและประสบการณ์การทำงานที่ผ่านมาของฉัน</p>
+            </div>
+
+            <!-- Timeline หวานๆ -->
+            <div class="relative border-l-4 border-dashed border-pink-300 ml-4 md:ml-32 space-y-16">
+                
+                <!-- ประสบการณ์ที่ 1 + รูปภาพ 3 รูปแรก -->
+                <div class="relative pl-8 group">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-white border-4 border-pink-500 rounded-full shadow-md"></div>
+                    <span class="hidden md:block absolute -left-36 top-0 text-md font-bold text-pink-400">2568 (ฝึกงาน)</span>
+                    
+                    <div class="bg-white p-6 md:p-8 rounded-3xl border-2 border-pink-100 shadow-sm group-hover:border-pink-300 transition-all space-y-6">
+                        <div>
+                            <span class="inline-block md:hidden text-xs font-bold text-pink-500 mb-2">2568 (ฝึกงาน)</span>
+                            <h3 class="text-2xl font-bold text-slate-800">นักศึกษาฝึกงาน</h3>
+                            <p class="text-md font-bold text-pink-500 mb-2">สำนักบริหารพื้นที่อนุรักษ์ที่ 9</p>
+                            <p class="text-slate-500 text-sm">ได้ฝึกทำเว็บสวยๆ และช่วยพี่ๆ ดีไซน์งาน สนุกมากก ได้เรียนรู้สกิลจัดเต็มแบบ 10/10 ได้ทำงานร่วมกับทีมพัฒนาในระบบจริง</p>
+                        </div>
+                        
+                        <!-- โซนรูปภาพ 3 รูปของประสบการณ์ที่ 1 -->
+                        <div class="grid grid-cols-3 gap-3">
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-pink-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=400" alt="ฝึกงาน 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-pink-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1531538606174-0f90ff5dce83?auto=format&fit=crop&q=80&w=400" alt="ฝึกงาน 2" class="w-full h-full object-cover">
+                            </div>
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-pink-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=400" alt="ฝึกงาน 3" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ประสบการณ์ที่ 2 + รูปภาพอีก 3 รูปหลัง -->
+                <div class="relative pl-8 group">
+                    <div class="absolute -left-[14px] top-1 w-6 h-6 bg-white border-4 border-purple-500 rounded-full shadow-md"></div>
+                    <span class="hidden md:block absolute -left-36 top-0 text-md font-bold text-purple-400">2567 (กิจกรรม)</span>
+                    
+                    <div class="bg-white p-6 md:p-8 rounded-3xl border-2 border-purple-100 shadow-sm group-hover:border-purple-300 transition-all space-y-6">
+                        <div>
+                            <span class="inline-block md:hidden text-xs font-bold text-purple-500 mb-2">2567 (กิจกรรม)</span>
+                            <h3 class="text-2xl font-bold text-slate-800">ประธานฝ่ายสันทนาการสุดปัง</h3>
+                            <p class="text-sm font-bold text-purple-500 mb-2">สโมสรนักศึกษาสุดคูล</p>
+                            <p class="text-slate-500 text-sm">จัดงานต้อนรับน้องใหม่ คุมงบประมาณ ประสานงานคนเป็นร้อย ทำเอาสกิลการคุยและการทำงานเป็นทีมพุ่งกระฉูดเลย!</p>
+                        </div>
+                        
+                        <!-- โซนรูปภาพ 3 รูปของประสบการณ์ที่ 2 -->
+                        <div class="grid grid-cols-3 gap-3">
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-purple-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=400" alt="กิจกรรม 1" class="w-full h-full object-cover">
+                            </div>
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-purple-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&q=80&w=400" alt="กิจกรรม 2" class="w-full h-full object-cover">
+                            </div>
+                            <div class="h-24 md:h-32 rounded-2xl overflow-hidden shadow-sm border border-purple-50 hover:scale-105 transition-transform duration-300">
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=400" alt="กิจกรรม 3" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ผลงาน (Portfolio Section - แปะลิงก์โครงงานตอนจบได้แบบสับๆ) -->
+    <section id="portfolio" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold text-cyan-600 mb-4">🎀 ผลงานชิ้นเอกสุดอลังการ 🎀</h2>
+                
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- การ์ดที่ 1: โครงงานจบการศึกษา พร้อมปุ่มแปะลิงก์เว็บใหญ่สะใจ -->
+                <div class="bg-gradient-to-b from-pink-50 via-[#fff9fa] to-white rounded-3xl overflow-hidden border-4 border-pink-200 group shadow-lg hover:shadow-2xl hover:scale-[1.03] transition-all duration-300 relative">
+                    <span class="absolute top-3 right-3 bg-red-500 text-white text-xs font-bold px-3 py-1.5 rounded-full z-10 shadow-md animate-pulse">⭐ โครงงานจบการศึกษา ⭐</span>
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=500" alt="Thesis Project" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-bold text-slate-800">การออกแบบและพัฒนาเว็บไซต์สินค้า OTOP บ้านปะอาว</h3>
+                 
+                        <div class="flex items-center justify-between pt-1">
+                            <span class="text-xs bg-pink-100 text-pink-600 px-3 py-1 rounded-full font-bold">React / Full-Stack</span>
+                        </div>
+                        <a href="https://phenomenal-moonbeam-ed3e66.netlify.app/" target="_blank" rel="noopener noreferrer"
+                           class="block text-center w-full bg-gradient-to-r from-pink-500 to-purple-500 hover:from-pink-600 hover:to-purple-600 text-white font-bold py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all transform active:scale-95 text-sm">
+                            เปิดดูเว็บโครงงาน 🚀
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: ผลงานทั่วไป -->
+                <div class="bg-[#fcf9ff] rounded-3xl overflow-hidden border-2 border-purple-100 group shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&q=80&w=500" alt="Project 2" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-slate-800">UI/UX Cute Study App</h3>
+                            <p class="text-slate-500 text-sm">ออกแบบหน้าตาแอปเรียนหนังสือให้มีความตะมุตะมิ น่าเรียนขึ้น 300%</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs bg-purple-100 text-purple-600 px-3 py-1 rounded-full font-bold">Figma App</span>
+                            <a href="#" class="text-purple-500 hover:text-purple-600 text-sm font-bold">ส่องเลย 🍧</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: ผลงานทั่วไป -->
+                <div class="bg-[#f4faff] rounded-3xl overflow-hidden border-2 border-cyan-100 group shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="h-48 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=500" alt="Project 3" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-slate-800">Cute Data Dashboard</h3>
+                            <p class="text-slate-500 text-sm">เปลี่ยนกราฟข้อมูลน่าเบื่อๆ ให้มีสีสันสดใส เข้าใจง่ายสุดๆ</p>
+                        </div>
+                    </div>
+                    <div class="p-6 pt-0 space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs bg-cyan-100 text-cyan-600 px-3 py-1 rounded-full font-bold">Python</span>
+                            <a href="#" class="text-cyan-500 hover:text-cyan-600 text-sm font-bold">ส่องเลย 🍨</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. ติดต่อฉัน (Contact Section) -->
+    <section id="contact" class="py-24 bg-gradient-to-tr from-pink-100 via-purple-100 to-cyan-100 relative overflow-hidden">
+        <!-- ลูกเล่นตกแต่งพื้นหลังสะท้อนแสง -->
+        <div class="absolute top-10 left-10 text-pink-300/50 text-5xl animate-bounce"><i class="fa-solid fa-heart"></i></div>
+        <div class="absolute bottom-10 right-10 text-cyan-300/50 text-5xl animate-bounce" style="animation-delay: 1s;"><i class="fa-solid fa-star"></i></div>
+
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <h2 class="text-4xl font-bold bg-gradient-to-r from-red-500 via-pink-500 to-purple-600 bg-clip-text text-transparent mb-4">💌 ทักทายกันได้ที่นี่เลยค่า </h2>
+                <p class="text-slate-500 font-medium">กดปุ่มด้านล่างเพื่อวาร์ปไปคุยกันในโซเชียลมีเดียสุดคิ้วท์ได้เยย!</p>
+            </div>
+
+            <!-- กล่องคอนแทค ดีไซน์คลีนๆ สวยๆ -->
+            <div class="bg-white/80 backdrop-blur-xl p-8 md:p-12 rounded-[2rem] border-4 border-white shadow-2xl shadow-pink-200/50 text-center max-w-2xl mx-auto">
+                
+                
+                
+                <!-- ข้อมูลติดต่อพื้นฐาน อีเมล/เบอร์โทร -->
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-10 font-medium">
+                    <div class="flex items-center space-x-3 bg-pink-50 text-pink-600 px-5 py-3 rounded-2xl border border-pink-100 shadow-sm w-full sm:w-auto justify-center">
+                        <i class="fa-solid fa-envelope text-lg"></i>
+                        <span class="text-sm">apichayafx11@gmail.com</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-cyan-50 text-cyan-600 px-5 py-3 rounded-2xl border border-cyan-100 shadow-sm w-full sm:w-auto justify-center">
+                        <i class="fa-solid fa-phone text-lg"></i>
+                        <span class="text-sm">081-632-7120</span>
+                    </div>
+                </div>
+
+                <!-- ปุ่มวาร์ปไป เฟสบุ๊ค และ ไอจี -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-purple-400">คลิกวาร์ปตรงนี้เลย ✨</h4>
+                    <div class="flex justify-center gap-6">
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/apichaya.phosiri.92" target="_blank" rel="noopener noreferrer"
+                           class="w-16 h-16 bg-white text-[#1877F2] rounded-2xl border border-slate-100 flex items-center justify-center text-3xl transition-all duration-300 transform hover:scale-125 hover:rotate-12 shadow-md hover:shadow-xl" 
+                           title="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/f2xus_/" target="_blank" rel="noopener noreferrer"
+                           class="w-16 h-16 bg-white text-transparent bg-clip-text bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] rounded-2xl border border-slate-100 flex items-center justify-center text-3xl transition-all duration-300 transform hover:scale-125 hover:-rotate-12 shadow-md hover:shadow-xl" 
+                           title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-8 border-t border-pink-100 text-center text-sm font-medium text-pink-400">
+        <p> Made with 💖 and Magic Dust &copy; 2026</p>
+    </footer>
+
+    <!-- JavaScript ควบคุมเมนูมือถือ -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        // เปิด-ปิดเมนูบนมือถือเมื่อกดปุ่มหัวใจ
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // เมื่อกดเมนูใดๆ เมนูมือถือจะหุบกลับอัตโนมัติ
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
